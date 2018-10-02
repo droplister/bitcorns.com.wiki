@@ -6,12 +6,6 @@ A farm is only as productive as the amount of crops it owns. The more crops, the
 
 Bitcorn, at its core, is an idle farming game. Harvests are executed on the blockchain and smart contract technology manages the distribution automatically.
 
-## How to Get Crops
-
-Owning CROPS is like owning land in the game. And you know what they say about land... "They're not making more of it." Small amounts of crops are available for sale [on our site](https://bitcorns.com/buy).
-
-There are opportunities to trade for crops with other players and occasional "crop dusting" events where small amounts of crops are given away to onboard new players.
-
 ## Harvest Schedule
 
 Because crops are a cryptographically modified organism (CMO) we can know their future yield with precision. Using the table below, [this calculator](https://bitcorns.com/calculator), and this [forecast tool](https://bitcorns.com/forecast), you can get a better picture.
@@ -45,6 +39,12 @@ Bitcorn can be played individually or cooperatively. For cooperatives, there are
 * [Dry as a Bone](https://github.com/droplister/bitcorns.com/wiki/Dry-as-a-Bone) (100% debuff to farm)
 
 Although these effects don't literally effect the bitcorn a farm harvests, they do effect the way their bitcorn is counted towards the final rankings. These effects stack!
+
+## How to Get Crops
+
+Owning CROPS is like owning land in the game. And you know what they say about land... "They're not making more of it." Small amounts of crops are available for sale [on our site](https://bitcorns.com/buy).
+
+There are opportunities to trade for crops with other players and occasional "crop dusting" events where small amounts of crops are given away to onboard new players.
 
 ## Noteworthy
 
