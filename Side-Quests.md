@@ -2,6 +2,8 @@ In addition to the "main quest" of the Bitcorn game there are also "side quests"
 
 ## How They Work
 
-Bitcorn Crops has a very creative community of cryptogamers who bring unique perspectives and spins on how the game should be played. Often, a "side quest" is related to owning certain cards. Other times, they can be extensions of the game, like Bitcorn Battle. And sometimes they're just fun achievements to accumulate.
+Bitcorn Crops has a very creative community of cryptogamers who bring unique perspectives and their own spin to the game. So, how a "side quest" works will vary greatly.
+
+Often, a "side quest" is related to owning certain cards. Other times, they can be extensions of the game, like Bitcorn Battle. The goal of this Wiki is to document each one, their status, and their creators.
 
 ## Contributing
