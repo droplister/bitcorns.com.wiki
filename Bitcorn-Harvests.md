@@ -37,6 +37,12 @@ There will only ever be 21 million Bitcorn.
 | Oct 1, 2021 | 525,000 | 20,475,000 |
 | Jan 1, 2022 | 525,000 | 21,000,000 |
 
+## Harvest Effects
+
+Bitcorn can be played individually or cooperatively. For cooperatives, there are several "harvest effects" which will impact the overall ranking of coops.
+
+They are: [Alpha Collectors](https://github.com/droplister/bitcorns.com/wiki/Alpha-Collectors) (50% buff to coop), [Corn Prayers](https://github.com/droplister/bitcorns.com/wiki/Corn-Prayers) (100% buff to farm), and [Dry as a Bone](https://github.com/droplister/bitcorns.com/wiki/Dry-as-a-Bone) (100% debuff to farm). 
+
 ## Noteworthy
 
 0.00003810 CROPS is the smallest a farm can be possibly be and still grow some bitcorn. And even then, it's only large enough to be productive in the first year of the game.
