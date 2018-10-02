@@ -14,8 +14,9 @@ There are opportunities to trade for crops with other players and occasional "cr
 
 ## Harvest Schedule
 
-Because crops are a cryptographically modified organism (CMO) we can know their future yield with precision. Use the table below, [this calculator](https://bitcorns.com/calculator), and [forecast tool](https://bitcorns.com/forecast) to get a better picture. There will only ever be 21 million Bitcorn.
+Because crops are a cryptographically modified organism (CMO) we can know their future yield with precision. Use the table below, [this calculator](https://bitcorns.com/calculator), and [forecast tool](https://bitcorns.com/forecast) to get a better picture.
 
+There will only ever be 21 million Bitcorn.
 
 | Date | Bitcorn | All-Time |
 |---|---|---|
@@ -41,3 +42,5 @@ Because crops are a cryptographically modified organism (CMO) we can know their 
 0.00003810 CROPS is the smallest a farm can be possibly be and still grow some bitcorn. And even then, it's only large enough to be productive in the first year of the game.
 
 This is due to bitcorn being indivisible. We recommend playing with 0.001 CROPS or more, for casual players, and 0.1 CROPS or more for competitive players.
+
+If you feel "late" to the game, don't worry. It's not the amount of crops you own that matters, it's how much bitcorn you accumulate. 
