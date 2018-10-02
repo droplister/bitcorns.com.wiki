@@ -14,4 +14,4 @@ We welcome all sorts of fun additions to the game. If your contribution requires
 
 Usually, if the idea is simple to implement, it will be implemented. Beyond that, you're free to come up with any zany idea you want and we can add it to this Wiki.
 
-If you're a developer, don't forget we have an API!
+If you're a developer, don't forget we have a Bitcorn API!
