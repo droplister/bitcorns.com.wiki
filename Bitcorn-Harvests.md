@@ -10,6 +10,8 @@ Bitcorn, at its core, is an idle farming game. Harvests are executed on the bloc
 
 Owning CROPS is like owning land in the game. And you know what they say about land... "They're not making more of it." Small amounts of crops are available for sale [on our site](https://bitcorns.com/buy).
 
+There are opportunities to trade for crops with other players and occasional "crop dusting" events where small amounts of crops are given away to onboard new players.
+
 ## Harvest Schedule
 
 Because crops are a cryptographically modified organism (CMO) we can know their future yield with precision. Use the table below, [this calculator](https://bitcorns.com/calculator), and [forecast tool](https://bitcorns.com/forecast) to get a better picture. There will only ever be 21 million Bitcorn.
