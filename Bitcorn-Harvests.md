@@ -1,4 +1,4 @@
-Bitcorn farms harvest their crops every three months for bitcorn. Over time, harvests will become less and less bountiful until no more bitcorn can grow. At that time, the game will end and the winners will be announced. This event will occur in January of 2022.
+Bitcorn farms harvest their crops every three months for bitcorn. Over time, harvests become less and less bountiful until no more bitcorn is grown. At that time, the game will end and the winners will be announced. This event will occur in January of 2022.
 
 ## How it Works
 
