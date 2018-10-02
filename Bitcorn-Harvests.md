@@ -39,9 +39,12 @@ There will only ever be 21 million Bitcorn.
 
 ## Harvest Effects
 
-Bitcorn can be played individually or cooperatively. For cooperatives, there are several "harvest effects" which will impact the overall ranking of coops.
+Bitcorn can be played individually or cooperatively. For cooperatives, there are several "harvest effects" which will impact the overall ranking of coops. These are major game dynamics.
+* [Alpha Collectors](https://github.com/droplister/bitcorns.com/wiki/Alpha-Collectors) (50% buff to coop)
+* [Corn Prayers](https://github.com/droplister/bitcorns.com/wiki/Corn-Prayers) (100% buff to farm)
+* [Dry as a Bone](https://github.com/droplister/bitcorns.com/wiki/Dry-as-a-Bone) (100% debuff to farm)
 
-They are: [Alpha Collectors](https://github.com/droplister/bitcorns.com/wiki/Alpha-Collectors) (50% buff to coop), [Corn Prayers](https://github.com/droplister/bitcorns.com/wiki/Corn-Prayers) (100% buff to farm), and [Dry as a Bone](https://github.com/droplister/bitcorns.com/wiki/Dry-as-a-Bone) (100% debuff to farm). 
+Although these effects don't literally effect the bitcorn a farm harvests, they do effect the way their bitcorn is counted towards the final rankings and eventual winners of SQUADGOALS.
 
 ## Noteworthy
 
