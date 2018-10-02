@@ -4,7 +4,11 @@ Bitcorn farms harvest their crops every three months for bitcorn. Over time, har
 
 A farm is only as productive as the amount of crops it owns. The more crops, the larger the farm, the more bitcorn, just like would be the case with a real farm.
 
-Bitcorn, at its core, is an idle farming game. Harvests are executed on the blockchain and smart contract technology manages the distribution automatically at that time.
+Bitcorn, at its core, is an idle farming game. Harvests are executed on the blockchain and smart contract technology manages the distribution automatically.
+
+## How to Get Crops
+
+Owning CROPS is like owning land in the game. And you know what they say about land... "They're not making more of it." Small amounts of crops are available for sale [on our site](https://bitcorns.com/buy).
 
 ## Harvest Schedule
 
@@ -32,4 +36,6 @@ Because crops are a cryptographically modified organism (CMO) we can know their 
 
 ## Noteworthy
 
-0.00003810 CROPS is the smallest a farm can be possibly be and still grow some bitcorn. And even then, it's only large enough to be productive in the first year of the game. This is due to bitcorn being indivisible.
+0.00003810 CROPS is the smallest a farm can be possibly be and still grow some bitcorn. And even then, it's only large enough to be productive in the first year of the game.
+
+This is due to bitcorn being indivisible. We recommend playing with 0.001 CROPS or more, for casual players, and 0.1 CROPS or more for competitive players.
