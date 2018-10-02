@@ -14,7 +14,7 @@ There are opportunities to trade for crops with other players and occasional "cr
 
 ## Harvest Schedule
 
-Because crops are a cryptographically modified organism (CMO) we can know their future yield with precision. Use the table below, [this calculator](https://bitcorns.com/calculator), and [forecast tool](https://bitcorns.com/forecast) to get a better picture.
+Because crops are a cryptographically modified organism (CMO) we can know their future yield with precision. Using the table below, [this calculator](https://bitcorns.com/calculator), and this [forecast tool](https://bitcorns.com/forecast), you can get a better picture.
 
 There will only ever be 21 million Bitcorn.
 
@@ -44,7 +44,7 @@ Bitcorn can be played individually or cooperatively. For cooperatives, there are
 * [Corn Prayers](https://github.com/droplister/bitcorns.com/wiki/Corn-Prayers) (100% buff to farm)
 * [Dry as a Bone](https://github.com/droplister/bitcorns.com/wiki/Dry-as-a-Bone) (100% debuff to farm)
 
-Although these effects don't literally effect the bitcorn a farm harvests, they do effect the way their bitcorn is counted towards the final rankings and eventual winners of SQUADGOALS.
+Although these effects don't literally effect the bitcorn a farm harvests, they do effect the way their bitcorn is counted towards the final rankings. These effects stack!
 
 ## Noteworthy
 
