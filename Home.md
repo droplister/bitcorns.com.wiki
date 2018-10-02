@@ -1,1 +1,1 @@
-ddddd
+Bitcorn Crops is a blockchain game built on Bitcoin using Counterparty technology. 
