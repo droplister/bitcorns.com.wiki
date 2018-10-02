@@ -1,1 +1,1 @@
-fds
+In addition to the "main quest" of the Bitcorn game there are also "side quests" for farmers to complete. Many of them contributed by community members looking to put their stamp on the game.
