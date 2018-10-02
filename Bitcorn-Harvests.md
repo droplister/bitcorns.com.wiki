@@ -42,7 +42,7 @@ Although these effects don't literally effect the bitcorn a farm harvests, they 
 
 ## How to Get Crops
 
-Owning CROPS is like owning land in the game. And you know what they say about land... "They're not making more of it." Small amounts of crops are available for sale [on our site](https://bitcorns.com/buy).
+Owning CROPS is like owning land in the game. And you know what they say about land... "They're not making more of it." But small amounts of crops are available for sale [on our site](https://bitcorns.com/buy).
 
 There are opportunities to trade for crops with other players and occasional "crop dusting" events where small amounts of crops are given away to onboard new players.
 
