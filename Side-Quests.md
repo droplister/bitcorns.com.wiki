@@ -1,4 +1,4 @@
-In addition to the "main quest" of the Bitcorn game there are also "side quests" for farmers to complete. Many of them contributed by community members.
+In addition to the "main quest" of the Bitcorn game there are also "side quests", many of them contributed by community of humble bitcorn farmers.
 
 ## How They Work
 
