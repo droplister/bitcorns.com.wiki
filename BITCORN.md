@@ -1,1 +1,1 @@
-BITCORN
+Bitcorn (BITCORN:XCP) is a kind of cryptographically modified organism (CMO) that is harvested four times per year by farms sowing Bitcorn Crops. Resistant to bugs and censorship of all types, there will only ever be 21,000,000 BITCORN.
