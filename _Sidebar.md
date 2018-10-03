@@ -19,5 +19,6 @@
 * * [Bitcorn Battle](https://github.com/droplister/bitcorns.com/wiki/Bitcorn-Battle)
 * * [Bitcorn Foundation](https://github.com/droplister/bitcorns.com/wiki/Bitcorn-Foundation)
 * * [Cornfetti Effect](https://github.com/droplister/bitcorns.com/wiki/Cornfetti-Effect)
+* * [Farmhand Droppings](https://github.com/droplister/bitcorns.com/wiki/Farmhand-Droppings)
 * * [Feature Frenzy](https://github.com/droplister/bitcorns.com/wiki/Feature-Frenzy)
 * * [Wheeler's Billboard](https://github.com/droplister/bitcorns.com/wiki/Wheeler's-Billboard)
