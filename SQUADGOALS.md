@@ -1,1 +1,1 @@
-SQUADGOALS
+Squad Goals (SQUADGOALS:XCP) is the trophy token that will be awarded in the Year 2022 to the Bitcorns.com coop that harvests the most Bitcorn in total. Ownership will go to the coop's creator and one token will go to each member farm.
