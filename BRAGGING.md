@@ -1,1 +1,1 @@
-BRAGGING
+Bragging (BRAGGING:XCP) is a trophy token that will be awarded in the Year 2022 to the Bitcorns.com farm that harvests the most Bitcorn in total. Literal cryptographic bragging rights are on the line here, so bring your "A" game!
